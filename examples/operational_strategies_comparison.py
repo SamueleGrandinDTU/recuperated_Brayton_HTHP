@@ -69,5 +69,3 @@ plot_operational_strategy(
 
 # This line has been added to show changes when commiting to the repository. It does not affect the functionality of the code.
 # In step 4 something will be modifed from the description to show also how it displays this type of changes before committing.
-
-# Let's add this line and not commit it before checking something else on another branch. This line is not part of the original code and is just for testing purposes.
