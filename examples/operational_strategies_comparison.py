@@ -58,7 +58,7 @@ result_TES_BR_variable = optimize_operational_strategy(
     heat_demand_profile="variable",
 )
 
-# 4. Plot the operational strategies in a 2x2 grid (rows: fixed and free demand, columns: S-BR and TES-BR), eventually save the figure as PNG file
+# 4. Plot the operational strategies in a 2x2 grid (rows: fixed and free demand, columns: S-BR and TES-BR), possibility to save the figure as PNG file
 plot_operational_strategy(
     [
         [result_S_BR_fixed, result_TES_BR_fixed],
@@ -66,3 +66,6 @@ plot_operational_strategy(
     ],
     save_path=None,
 )
+
+# This line has been added to show changes when commiting to the repository. It does not affect the functionality of the code.
+# In step 4 something will be modifed from the description to show also how it displays this type of changes before committing.
