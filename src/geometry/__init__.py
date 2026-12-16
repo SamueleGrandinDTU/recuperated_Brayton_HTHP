@@ -8,5 +8,3 @@ __all__ = [
     "calculate_tanks_geometry",
     "size_HX",
 ]
-
-# In this phrase there will be a typo that will be flagged in the pull request stage
